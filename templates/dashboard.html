@@ -2044,7 +2044,7 @@ loadMe().then(()=>{ loadBots(); checkNotices(); });
   function mirror(src,dst,fmt){var a=document.getElementById(src),b=document.getElementById(dst);if(!a||!b)return;
     var f=function(){b.textContent=fmt?fmt(a.textContent):a.textContent};f();
     new MutationObserver(f).observe(a,{childList:true,characterData:true,subtree:true});}
-  mirror("credits-value","hh-credits");mirror("groups-count","hh-guilds");mirror("last-updated","hh-sync");
+  mirror("credits-value","hh-credits");mirror("last-updated","hh-sync");
   mirror("avatar-uname","hh-user",function(t){return t.replace(/^@/,"")||"operator"});
 })();
 
